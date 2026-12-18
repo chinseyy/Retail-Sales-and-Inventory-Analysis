@@ -24,6 +24,9 @@ CREATE TABLE Products (
     Stock_Quantity INT
 );
 
+-- 2.3 Orders Table
+
+
 CREATE TABLE Orders (
     Order_ID INT PRIMARY KEY,
     Customer_ID INT,
@@ -32,6 +35,7 @@ CREATE TABLE Orders (
     FOREIGN KEY (Customer_ID) REFERENCES Customers(Customer_ID)
 );
 
+-- 2.4 Order_Details Table
 
 CREATE TABLE Order_Details (
     Order_Detail_ID INT PRIMARY KEY,
@@ -43,7 +47,7 @@ CREATE TABLE Order_Details (
     FOREIGN KEY (Product_ID) REFERENCES Products(Product_ID)
 );
 
-
+-- 2.5 Stores Table
 CREATE TABLE Stores (
     Store_ID INT PRIMARY KEY,
     Store_Name VARCHAR(100),
